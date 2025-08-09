@@ -1,0 +1,83 @@
+#ListView{
+    min-height: 400px;
+    height: auto;
+    width: 460px;
+    border-radius: 20px;
+    border: 5px solid transparent;
+    border-radius: 16px;
+    background: 
+    linear-gradient(to right, rgb(139, 20, 139),black) padding-box,
+    linear-gradient(45deg, red,orange,yellow,green,blue,indigo,violet,white) border-box;
+    color: white;
+    font-size: 30px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 350px;
+    border-radius: 20px;
+    cursor: pointer;
+    background-size: 300% 300%;
+    animation: movingborder 4s linear infinite;
+    transition: transform 0.3s ease;
+} 
+#ListView:hover{
+    transform: translateY(-2px) ;
+}
+@keyframes movingborder {
+    0%{
+        background-position: 0% 50%;
+    }
+    100%{
+        background-position: 100% 50%;
+    }
+}
+#numberlist{
+    
+    height: 40px;
+    width: 400px;
+    background-color: rgba(243, 243, 243, 0.3);
+    border: 1px solid white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    
+    padding: 0 5px;
+    margin-bottom: 8px;
+    margin-left: 8px;
+    
+}
+h2{
+    font-size: 40px;
+    margin-left: 30px;
+   padding-top: 20px;
+}
+#buttondiv{
+    display: "flex";
+    gap: "10px";
+    margin-top: "10px";
+    padding: 6px 10px white;
+    font-size: 1.5rem;
+    border-radius: 50px;
+}
+#buttonlist{
+    height: 40px;
+    width: 120px;
+    margin-left: 30px;
+    margin-bottom: 30px;
+    font-size: 15px;
+    border: 1px solid transparent;
+    box-shadow: 0 0 10px rgba(245, 243, 243, 2.5);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    
+}
+#buttonlist:hover{
+    transform: translateY(-5px) ;
+}
+#indexnumber{
+    margin-top: 20px;
+    margin-left: 40px;
+}
+p{
+    margin-left: 30px;
+} 
